@@ -10,6 +10,9 @@ My name is Wes James-Smith, and I am an alumnus of Houston Community College, sp
 ## Quote
 As my 5th grade teacher (who also happens to be my grandmother) says "A job worth doing is worth doing well" -M. J. Rutherford
 
+## Role Model
+Symone Beez - GovTech Influencer 
+
 ## Objective/Career Goals
 
 To leverage a proven background in operational risk management and regulatory compliance (Navy AZ) to secure a role within Governance, Risk, and Compliance (GRC). Seeking to contribute immediate value in policy enforcement and compliance documentation to strengthen the organization's security posture.
@@ -45,8 +48,9 @@ To leverage a proven background in operational risk management and regulatory co
 
 ## Certifications
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" /> IN-WORK
+    
+<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" /> IN-WORK
 </div>
 
 ## Projects
